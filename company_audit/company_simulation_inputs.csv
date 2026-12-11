@@ -1,0 +1,3 @@
+ticker,instrument,price_currency,provider,start_year,end_year,intervals,metric,cagr_decimal,cagr_display_pct,extraction_date,approval_status
+LLY,common_stock,USD,Yahoo Finance,2020,2025,5,stock_cagr,0.4632194577491145773815021903583640579253606927565,46.32,2026-12-10,approved_academic_v1
+NVO,ADR,USD,Yahoo Finance,2020,2025,5,stock_cagr,0.0967376383602197041202932404410296745301897494591,9.67,2026-12-10,approved_academic_v1

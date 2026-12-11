@@ -1,0 +1,7 @@
+modelo,ultimo_anio_ajuste,ultimo_anio_oms,anio_base_consulta,anios_desde_ajuste_al_anio_base,horizonte_anios,anio_proyectado,anios_desde_ajuste_al_anio_proyectado,anios_desde_oms_al_anio_proyectado,prevalencia_pct,derivada_pp_por_anio,origen,estado
+exponencial,2022,2024,2026,4,5,2031,9,7,19.654361681396043,0.5128342227231815,extrapolacion_biofinance,educativa
+exponencial,2022,2024,2026,4,10,2036,14,12,22.39331534238272,0.5843007600026127,extrapolacion_biofinance,educativa
+logaritmico,2022,2024,2026,4,5,2031,9,7,13.73984515650015,0.06539137809505663,extrapolacion_biofinance,educativa
+logaritmico,2022,2024,2026,4,10,2036,14,12,14.048758950848368,0.05843484851047613,extrapolacion_biofinance,educativa
+lineal,2022,2024,2026,4,5,2031,9,7,17.404640179266927,0.27405524923128344,extrapolacion_biofinance,educativa
+lineal,2022,2024,2026,4,10,2036,14,12,18.774916425423346,0.27405524923128344,extrapolacion_biofinance,educativa

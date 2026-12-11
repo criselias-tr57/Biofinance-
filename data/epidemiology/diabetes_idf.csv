@@ -1,0 +1,7 @@
+year,people_with_diabetes,reference_population,age_min,age_max,data_type,edition,publication_year
+2000,151000000,3288795000,20,79,historical_epidemiological_estimate,1,2000
+2011,366000000,4407000000,20,79,historical_epidemiological_estimate,5,2011
+2019,463000000,,20,79,historical_epidemiological_estimate,9,2019
+2021,537000000,,20,79,historical_epidemiological_estimate,10,2021
+2024,588715600,5301696500,20,79,historical_epidemiological_estimate,11,2025
+2050,852472100,6582467500,20,79,external_projection,11,2025

@@ -1,0 +1,3 @@
+year,people_with_obesity,age_min,bmi_threshold_kg_m2,geographic_coverage,unit,data_type,source,edition
+2010,524000000,20,30,GLOBAL,people,historical_epidemiological_estimate,WOF_ATLAS_2025,2025
+2030,1130000000,20,30,GLOBAL,people,external_projection,WOF_ATLAS_2025,2025

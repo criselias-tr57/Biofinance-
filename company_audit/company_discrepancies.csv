@@ -1,0 +1,57 @@
+category,ticker,period,field,preliminary_or_contrast,audited,audited_minus_reference,unit,notes
+source_reference,LLY,2021,Mounjaro,https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm · Item 7; Results of Operations; revenue by product,https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm · Item 8 · Note 2 Revenue · U.S. and Outside U.S.,,,Se enlaza a la tabla oficial que contiene la marca y los años correspondientes.
+source_reference,LLY,2021,Zepbound,https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm · Item 7; Results of Operations; revenue by product,https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm · Item 8 · Note 2 Revenue · U.S. and Outside U.S.,,,Se enlaza a la tabla oficial que contiene la marca y los años correspondientes.
+source_reference,LLY,2022,Zepbound,https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm · Item 7; Results of Operations; revenue by product,https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm · Item 8 · Note 2 Revenue · U.S. and Outside U.S.,,,Se enlaza a la tabla oficial que contiene la marca y los años correspondientes.
+source_reference,LLY,2023,Zepbound,https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/lly-20241231.htm · Item 7; Results of Operations; revenue by product,https://www.sec.gov/Archives/edgar/data/59478/000005947824000065/lly-20231231.htm · Item 7 · Results of Operations · revenue by product · Total,,,Se enlaza a la tabla oficial que contiene la marca y los años correspondientes.
+stock_vs_preliminary,LLY,2020,adjusted_close,159.26,159.261962890625,0.001962890625,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,LLY,2020,adjusted_close,159.261974,159.261962890625,-0.000011109375,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,LLY,2021,adjusted_close,264.5,264.49932861328125,-0.00067138671875,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,LLY,2021,adjusted_close,264.499325,264.49932861328125,0.00000361328125,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,LLY,2022,adjusted_close,355.1,355.1044006347656,0.0044006347656,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,LLY,2022,adjusted_close,355.104429,355.1044006347656,-0.0000283652344,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,LLY,2023,adjusted_close,571.4,571.3950805664062,-0.0049194335938,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,LLY,2023,adjusted_close,571.395123,571.3950805664062,-0.0000424335938,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,LLY,2024,adjusted_close,761.68,761.6758422851562,-0.0041577148438,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,LLY,2024,adjusted_close,761.675805,761.6758422851562,0.0000372851562,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,LLY,2025,adjusted_close,1068.22,1068.216796875,-0.003203125,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,LLY,2025,adjusted_close,1068.216639,1068.216796875,0.000157875,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,NVO,2020,adjusted_close,30.59,30.540517807006836,-0.049482192993164,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,NVO,2020,adjusted_close,31.785391,30.540517807006836,-1.244873192993164,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,NVO,2021,adjusted_close,50,49.939266204833984,-0.060733795166016,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,NVO,2021,adjusted_close,51.666328,49.939266204833984,-1.727061795166016,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,NVO,2022,adjusted_close,61.32,61.25426483154297,-0.06573516845703,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,NVO,2022,adjusted_close,63.090935,61.25426483154297,-1.83667016845703,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,NVO,2023,adjusted_close,94.94,94.84619903564453,-0.09380096435547,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,NVO,2023,adjusted_close,97.3281,94.84619903564453,-2.48190096435547,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,NVO,2024,adjusted_close,79.81,79.73214721679688,-0.07785278320312,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,NVO,2024,adjusted_close,81.560042,79.73214721679688,-1.82789478320312,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+stock_vs_preliminary,NVO,2025,adjusted_close,48.54,48.460750579833984,-0.079249420166016,USD,Cierre de tabla Marilux frente a archivo diario Yahoo.
+stock_vs_spg,NVO,2025,adjusted_close,49.205368,48.460750579833984,-0.744617420166016,USD,Cierre ajustado de diciembre en Stock Analysis / S&P Global.
+recalculated_metric,LLY,2020–2021,stock_annual_return,0.660806228808,0.6607815438952565928346851397360566700953648191042,-0.0000246849127434071653148602639433299046351808958,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,LLY,2021–2022,stock_annual_return,0.342533081285,0.3425531266809227593868039580418579933297289039927,0.0000200453959227593868039580418579933297289039927,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,LLY,2022–2023,stock_annual_return,0.609124190369,0.6090903957963093936828667567432531769130848595648,-0.0000337945726906063171332432567468230869151404352,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,LLY,2023–2024,stock_annual_return,0.333006650333,0.3330108504436730355491175070883694683835982368221,0.0000042001106730355491175070883694683835982368221,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,LLY,2024–2025,stock_annual_return,0.402452473480,0.4024559235989015365923170681986444249564813040614,0.0000034501189015365923170681986444249564813040614,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,LLY,2020–2025,stock_cumulative_return,5.707396709783,5.7072939293647301931363696984840657512911271321418,-0.0001027804182698068636303015159342487088728678582,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,LLY,2020–2025,stock_cagr,0.463223942103,0.4632194577491145773815021903583640579253606927565,-0.0000044843538854226184978096416359420746393072435,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,NVO,2020–2021,stock_annual_return,0.634521085322,0.6351807300849542503151161209368569716797426677547,0.0006596447629542503151161209368569716797426677547,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,NVO,2021–2022,stock_annual_return,0.226400000000,0.2265751879552792701352745806392005984578002176224,0.0001751879552792701352745806392005984578002176224,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,NVO,2022–2023,stock_annual_return,0.548271363340,0.5484015569607056346684806016449185500098008445054,0.0001301936207056346684806016449185500098008445054,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,NVO,2023–2024,stock_annual_return,-0.159363808721,-0.15935326847592044928666038865498611258818803967323,0.00001054024507955071333961134501388741181196032677,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,NVO,2024–2025,stock_annual_return,-0.391805538153,-0.39220562506530697295021607811650624356704165879473,-0.00040008691230697295021607811650624356704165879473,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,NVO,2020–2025,stock_cumulative_return,0.586793069631,0.5867691204867441050028674982805343238095987357718,-0.0000239491442558949971325017194656761904012642282,ratio,Diferencia superior al redondeo de la cifra preliminar.
+recalculated_metric,NVO,2020–2025,stock_cagr,0.096740948958,0.0967376383602197041202932404410296745301897494591,-0.0000033105977802958797067595589703254698102505409,ratio,Diferencia superior al redondeo de la cifra preliminar.
+distribution_amount,NVO,2020-03-27,dividend,0.391302,0.3935,0.002198,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2020-08-14,dividend,0.258889,0.259,0.000111,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2021-03-26,dividend,0.461061,0.4745,0.013439,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2021-08-16,dividend,0.275144,0.2785,0.003356,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2022-03-25,dividend,0.511212,0.518,0.006788,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2022-08-12,dividend,0.288873,0.292,0.003127,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2023-03-24,dividend,0.590291,0.5945,0.004209,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2023-08-18,dividend,0.438169,0.442,0.003831,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2024-03-22,dividend,0.929335,0.93,0.000665,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2024-08-16,dividend,0.516902,0.513,-0.003902,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2025-03-31,dividend,1.142561,1.099,-0.043561,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+distribution_amount,NVO,2025-08-18,dividend,0.58432,0.584,-0.00032,USD,Fecha coincidente. La base exacta de la diferencia de importe sigue indeterminada.
+publication_precision,LLY,2024,revenue,45043,45042.7,-0.3,USD million,La comparativa 2025 redondea; se conserva la precisión del 10-K 2024.
+publication_precision,LLY,2025,Mounjaro,22966,22965,-1,USD million,La suma de las dos geografías redondeadas difiere del total publicado.

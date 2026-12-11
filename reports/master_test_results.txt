@@ -1,0 +1,86 @@
+Entorno limpio de Python y dependencias instaladas
+Python 3.12.14
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+No broken requirements found.
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+lxml==6.1.1
+matplotlib==3.10.8
+numpy==2.3.5
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.17.0
+tzdata==2026.6
+
+Obesidad | python -B -m unittest discover -s tests -v
+test_derivatives_match_centered_differences (test_obesity_models.ObesityModelsTest.test_derivatives_match_centered_differences) ... ok
+test_exponential_optimum_in_percentage_scale (test_obesity_models.ObesityModelsTest.test_exponential_optimum_in_percentage_scale) ... ok
+test_held_out_metrics_and_selection (test_obesity_models.ObesityModelsTest.test_held_out_metrics_and_selection) ... ok
+test_linear_and_logarithmic_residuals_are_orthogonal (test_obesity_models.ObesityModelsTest.test_linear_and_logarithmic_residuals_are_orthogonal) ... ok
+test_projections_and_range_limits (test_obesity_models.ObesityModelsTest.test_projections_and_range_limits) ... ok
+test_report_generation (test_obesity_models.ObesityModelsTest.test_report_generation) ... ok
+test_source_hash_and_wof_are_separate (test_obesity_models.ObesityModelsTest.test_source_hash_and_wof_are_separate) ... ok
+test_training_and_evaluation_periods (test_obesity_models.ObesityModelsTest.test_training_and_evaluation_periods) ... ok
+test_automatic_year_uses_santiago (test_obesity_validation.ObesityValidationTest.test_automatic_year_uses_santiago) ... ok
+test_definitive_parameters_match_academic_reference (test_obesity_validation.ObesityValidationTest.test_definitive_parameters_match_academic_reference) ... ok
+test_future_changes_do_not_affect_fit (test_obesity_validation.ObesityValidationTest.test_future_changes_do_not_affect_fit) ... ok
+test_projections_by_query_year_and_fixed_parameters (test_obesity_validation.ObesityValidationTest.test_projections_by_query_year_and_fixed_parameters) ... ok
+test_reports_respect_record_counts_and_time_columns (test_obesity_validation.ObesityValidationTest.test_reports_respect_record_counts_and_time_columns) ... ok
+test_reproduces_approved_csvs_byte_for_byte (test_obesity_validation.ObesityValidationTest.test_reproduces_approved_csvs_byte_for_byte) ... ok
+test_retrospective_windows_and_metrics (test_obesity_validation.ObesityValidationTest.test_retrospective_windows_and_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.982s
+
+OK
+
+Auditoría | python -B -m unittest discover -s pruebas -v
+test_cierres_de_calendario_y_proveedor_unico (test_auditoria.AuditarTest.test_cierres_de_calendario_y_proveedor_unico) ... ok
+test_discrepancia_nvo_y_contraste_lly (test_auditoria.AuditarTest.test_discrepancia_nvo_y_contraste_lly) ... ok
+test_eventos_corporativos (test_auditoria.AuditarTest.test_eventos_corporativos) ... ok
+test_integridad_y_orden_de_finanzas (test_auditoria.AuditarTest.test_integridad_y_orden_de_finanzas) ... ok
+test_metricas_y_numero_de_intervalos (test_auditoria.AuditarTest.test_metricas_y_numero_de_intervalos) ... ok
+test_productos_ausentes_sin_ceros (test_auditoria.AuditarTest.test_productos_ausentes_sin_ceros) ... ok
+test_reproducibilidad_de_los_csv (test_auditoria.AuditarTest.test_reproducibilidad_de_los_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.209s
+
+OK
+
+Auditoría | python -B company_audit/auditar.py --check
+company_financials.csv · 10 filas
+company_product_sales.csv · 20 filas
+company_stock_prices.csv · 12 filas
+company_metrics.csv · 28 filas
+company_corporate_actions.csv · 37 filas
+company_discrepancies.csv · 56 filas
+company_source_inventory.csv · 23 filas
+
+Reconstrucción desde la captura OMS y reproducción de resultados
+Verificadas o reproducidas las series OMS de 33 y 45 registros.
+Modelo seleccionado para uso educativo: Exponencial
+RMSE de 2023–2024: 0.199264 puntos porcentuales.
+Tablas y gráficos: <directorio temporal>/modelos
+Base de consulta 2026 → horizontes 2031 y 2036.
+Resultados retrospectivos y horizontes en <directorio temporal>/validacion
+Datos OMS reproducidos byte por byte: obesity_who.csv
+Datos OMS reproducidos byte por byte: obesity_who_global_1980_2024.csv
+Gráfico reproducido y PNG válido: ajustes_y_proyecciones.png | bytes idénticos: sí
+Gráfico reproducido y PNG válido: derivadas.png | bytes idénticos: sí
+Tabla reproducida, tolerancia numérica 1e-9: metricas.csv
+Tabla reproducida, tolerancia numérica 1e-9: parametros.csv
+Tabla reproducida, tolerancia numérica 1e-9: proyecciones.csv
+Tabla reproducida, tolerancia numérica 1e-9: residuos.csv
+Gráfico reproducido y PNG válido: residuos.png | bytes idénticos: sí
+Tabla reproducida, tolerancia numérica 1e-9: obesity_backtesting.csv
+Gráfico reproducido y PNG válido: obesity_backtesting_errors.png | bytes idénticos: sí
+Tabla reproducida, tolerancia numérica 1e-9: obesity_backtesting_residuals.csv
+Gráfico reproducido y PNG válido: obesity_backtesting_residuals.png | bytes idénticos: sí
+Tabla reproducida, tolerancia numérica 1e-9: obesity_projection_horizons.csv
+Gráfico reproducido y PNG válido: obesity_projection_horizons.png | bytes idénticos: sí
